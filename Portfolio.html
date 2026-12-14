@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Alex Rivera – Designer & Developer</title>
+<meta name="claude:search" content="A single-page personal portfolio for a designer and developer, with an intro, a list of selected projects, an about section and contact links. Clean editorial look with a large name headline and cobalt accent. Placeholder content meant to be replaced. Similar to a freelancer or creative portfolio template.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eceef2; --surface:#f8f9fb; --ink:#13203a; --muted:#5a6479; --line:#cfd4de; --accent:#2f4bff; --accent-ink:#fff;
+  --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"Instrument Sans","Helvetica Neue",Arial,sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0f1524;--surface:#172037;--ink:#e8ecf6;--muted:#9aa5bf;--line:#2a3550;--accent:#7f93ff;--accent-ink:#0f1524;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0f1524;--surface:#172037;--ink:#e8ecf6;--muted:#9aa5bf;--line:#2a3550;--accent:#7f93ff;--accent-ink:#0f1524;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1.5rem 0}
+.mark{font:800 1.1rem var(--display);text-decoration:none}
+nav{display:flex;gap:1.5rem}
+nav a{text-decoration:none;color:var(--muted);font-weight:500}
+nav a:hover{color:var(--ink)}
+.hero{padding:clamp(3rem,10vw,8rem) 0 clamp(3rem,8vw,6rem)}
+.hero h1{font:800 clamp(3.2rem,12vw,9.5rem)/.9 var(--display);letter-spacing:-.04em;margin:0 0 2rem}
+.hero p{max-width:34rem;font-size:1.25rem;color:var(--muted);margin:0 0 2rem}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:.85rem 1.4rem;border-radius:.4rem;font-weight:500;text-decoration:none}
+.btn:hover{filter:brightness(1.1)}
+section{padding:clamp(2.5rem,6vw,4.5rem) 0;border-top:1px solid var(--line)}
+h2{font:800 clamp(1.8rem,4vw,2.6rem)/1.1 var(--display);letter-spacing:-.02em;margin:0 0 2rem}
+.work{list-style:none;margin:0;padding:0}
+.work li{border-bottom:1px solid var(--line)}
+.work a{display:grid;grid-template-columns:1fr auto;gap:.25rem 1.5rem;padding:1.5rem .75rem;text-decoration:none;transition:background .2s,padding .2s}
+.work a:hover{background:var(--surface);padding-left:1.25rem}
+.work h3{font:500 clamp(1.4rem,3vw,2rem)/1.2 var(--display);margin:0}
+.work .yr{color:var(--muted);align-self:center;grid-row:span 2}
+.work p{margin:0;color:var(--muted);max-width:40rem}
+.about{display:grid;grid-template-columns:2fr 1fr;gap:3rem}
+.about p{margin:0 0 1rem;max-width:38rem}
+.skills{list-style:none;margin:0;padding:1.25rem;background:var(--surface);border-radius:.5rem;align-self:start}
+.skills li{padding:.35rem 0;border-bottom:1px solid var(--line)}
+.skills li:last-child{border:0}
+.contact a.big{font:800 clamp(1.6rem,6vw,3.5rem)/1.1 var(--display);letter-spacing:-.03em;text-decoration-thickness:3px;text-underline-offset:.2em;text-decoration-color:var(--accent);overflow-wrap:anywhere}
+.links{display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:1.5rem;color:var(--muted)}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem}
+@media (max-width:42rem){.about{grid-template-columns:1fr}nav{gap:1rem}.work .yr{grid-row:auto;grid-column:1}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="#top">Alex Rivera</a>
+    <nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <h1>I design and build for the web.</h1>
+      <p>Independent designer and front-end developer. I help small teams turn rough ideas into clear, fast, well-made products.</p>
+      <a class="btn" href="#work">See selected work</a>
+    </div>
+
+    <section id="work">
+      <h2>Selected work</h2>
+      <ul class="work">
+        <li><a href="#contact"><h3>Fieldnotes</h3><span class="yr">2026</span><p>A note-taking app for researchers, from first sketch to launch.</p></a></li>
+        <li><a href="#contact"><h3>Harbor Coffee</h3><span class="yr">2025</span><p>Brand identity and online ordering for a three-shop roaster.</p></a></li>
+        <li><a href="#contact"><h3>Transit Pulse</h3><span class="yr">2025</span><p>A live dashboard that shows city bus delays by neighborhood.</p></a></li>
+        <li><a href="#contact"><h3>Open Shelf</h3><span class="yr">2024</span><p>Website and catalog for a community lending library.</p></a></li>
+      </ul>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <div class="about">
+        <div>
+          <p>I’m Alex, a designer and developer with eight years of experience across startups and studios. I like projects where the design and the code are made by the same person, so nothing gets lost in handoff.</p>
+          <p>Outside of work I make zines, cycle too far, and collect old road maps.</p>
+        </div>
+        <ul class="skills" aria-label="Skills">
+          <li>Product design</li><li>Brand identity</li><li>HTML, CSS, JavaScript</li><li>React</li><li>Accessibility</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Let’s work together</h2>
+      <a class="big" href="mailto:hello@example.com">hello@example.com</a>
+      <div class="links"><a href="#contact">GitHub</a><a href="#contact">LinkedIn</a><a href="#contact">Dribbble</a></div>
+    </section>
+  </main>
+
+  <footer>© 2026 Alex Rivera</footer>
+</div>
+</body>
+</html>
